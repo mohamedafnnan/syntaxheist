@@ -3,9 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Preview the SyntaxHeist team registration form for the 20–21 March 2027 hackathon at FISAT, Angamaly.">
-  <meta name="theme-color" content="#080b0a">
+  <meta name="description" content="Try the local SyntaxHeist registration form demo for the 20–21 March 2027 hackathon at FISAT, Angamaly.">
+  <meta name="theme-color" content="#101811">
   <title>Registration demo — SyntaxHeist</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./styles.css">
   <script src="./script.js" defer></script>
 </head>
@@ -14,16 +15,16 @@
   <div class="page-shell">
     <div class="announcement">
       <div class="wrap announcement-inner">
-        <span><strong>Registration flow</strong> / local demo only</span>
-        <span>20–21 March 2027 / FISAT, Angamaly</span>
+        <p>SyntaxHeist registration preview</p>
+        <p>20–21 March 2027 at FISAT, Angamaly</p>
       </div>
     </div>
 
     <header class="site-header">
       <div class="wrap header-inner">
         <a class="brand" href="./" aria-label="SyntaxHeist home">
-          <span class="brand-mark" aria-hidden="true">SH<span>/27</span></span>
-          <span class="brand-text">SyntaxHeist<span>24-hour hackathon</span></span>
+          <span class="brand-mark" aria-hidden="true">SH</span>
+          <span class="brand-text">SyntaxHeist<span>IEEE FISAT Student Branch</span></span>
         </a>
         <div class="organizer-logo-plate" aria-label="IEEE and FISAT IEEE Student Branch">
           <img class="ieee-logo" src="./assets/ieee-master-brand.png" alt="IEEE master brand">
@@ -32,27 +33,28 @@
         </div>
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation">Menu</button>
         <nav class="site-nav" id="primary-navigation" data-site-nav aria-label="Primary navigation">
-          <a href="./#mission">Brief</a>
+          <a href="./#event">The event</a>
           <a href="./#tracks">Tracks</a>
-          <a href="./#schedule">Schedule</a>
-          <a href="./#venue">Venue</a>
-          <a class="nav-cta" href="./register.html" aria-current="page">Registration demo <span aria-hidden="true">↗</span></a>
+          <a href="./#programme">Programme</a>
+          <a href="./#place">The place</a>
+          <a class="nav-cta" href="./register.html" aria-current="page">Registration demo</a>
         </nav>
       </div>
     </header>
 
     <main id="main-content">
-      <section class="page-intro" aria-labelledby="registration-title">
-        <div class="wrap page-intro-grid">
+      <section class="register-intro" aria-labelledby="registration-title">
+        <div class="wrap register-intro-grid">
           <div>
-            <p class="section-index">SH/27 <span>//</span> team registration</p>
-            <h1 id="registration-title">Register your team.</h1>
-            <p class="page-intro-dek">Enter the details a real event form would ask for. This preview validates them in your browser, then shows a local confirmation.</p>
+            <p class="section-kicker">A local preview</p>
+            <h1 id="registration-title">Try the team form.</h1>
+            <p>This form checks your entries in the browser and shows a sample confirmation. It will not send or save them, and completing it does not register you for SyntaxHeist.</p>
           </div>
-          <aside class="intro-ticket" aria-label="Event details">
-            <span>EVENT / SYNTAXHEIST</span>
-            <strong>20–21 MAR 2027</strong>
-            <small>24 HOURS / FISAT / ANGAMALY</small>
+          <aside class="event-ticket" aria-label="SyntaxHeist event details">
+            <h2>SyntaxHeist</h2>
+            <p><time datetime="2027-03-20T10:00:00+05:30">20 March 2027, 10:00 AM</time></p>
+            <p><time datetime="2027-03-21T10:00:00+05:30">21 March 2027, 10:00 AM</time></p>
+            <p>FISAT, Angamaly, Kerala</p>
           </aside>
         </div>
       </section>
@@ -60,22 +62,20 @@
       <section class="form-section" aria-label="Registration form demonstration">
         <div class="wrap form-shell">
           <aside class="form-aside">
-            <p class="eyebrow">Read before filling</p>
-            <h2>This form does not submit.</h2>
-            <p>Nothing is sent to a server or saved by this page. For real registration details, contact the IEEE FISAT Student Branch.</p>
+            <h2>Before you start</h2>
+            <p>Nothing on this page leaves your browser. For official registration details, contact IEEE FISAT Student Branch.</p>
             <a href="mailto:ieeefisat@fisat.ac.in">ieeefisat@fisat.ac.in</a>
             <dl class="event-facts">
-              <div><dt>Starts</dt><dd><time datetime="2027-03-20T10:00:00+05:30">20 March 2027 / 10:00 AM</time></dd></div>
-              <div><dt>Ends</dt><dd><time datetime="2027-03-21T10:00:00+05:30">21 March 2027 / 10:00 AM</time></dd></div>
-              <div><dt>Location</dt><dd>FISAT, Angamaly, Kerala</dd></div>
+              <div><dt>Starts</dt><dd><time datetime="2027-03-20T10:00:00+05:30">20 March at 10 AM</time></dd></div>
+              <div><dt>Ends</dt><dd><time datetime="2027-03-21T10:00:00+05:30">21 March at 10 AM</time></dd></div>
+              <div><dt>Place</dt><dd>FISAT, Angamaly</dd></div>
             </dl>
           </aside>
 
           <div class="form-content">
             <form class="form" data-registration-form novalidate>
-              <p class="form-notice"><strong>Local demo</strong><span>Complete the fields to see the confirmation state. No registration data leaves this browser.</span></p>
               <div class="form-grid">
-                <h3 class="form-section-title">Team details <small>All fields marked * are required</small></h3>
+                <h3 class="form-section-title">Team details <small>Required fields marked *</small></h3>
                 <div class="field">
                   <label for="teamName">Team name <span>*</span></label>
                   <input id="teamName" name="teamName" type="text" required autocomplete="organization" maxlength="80" placeholder="e.g. Compile Club" aria-describedby="teamName-error">
@@ -93,23 +93,23 @@
                   <span class="field-error" id="teamSize-error" data-error-for="teamSize"></span>
                 </div>
                 <div class="field">
-                  <label for="institution">College / institution <span>*</span></label>
+                  <label for="institution">College or institution <span>*</span></label>
                   <input id="institution" name="institution" type="text" required autocomplete="organization-title" maxlength="120" placeholder="Your college or institution" aria-describedby="institution-error">
                   <span class="field-error" id="institution-error" data-error-for="institution"></span>
                 </div>
                 <div class="field">
-                  <label for="track">Preferred track <span>*</span></label>
+                  <label for="track">Preferred direction <span>*</span></label>
                   <select id="track" name="track" required aria-describedby="track-error">
                     <option value="">Choose a direction</option>
-                    <option value="human-systems">Human systems</option>
-                    <option value="planet-place">Planet / place</option>
-                    <option value="open-infrastructure">Open infrastructure</option>
-                    <option value="open-track">Open track</option>
+                    <option value="human-systems">Access and everyday services</option>
+                    <option value="planet-place">Climate and shared places</option>
+                    <option value="open-infrastructure">Open tools and shared data</option>
+                    <option value="open-track">My own question</option>
                   </select>
                   <span class="field-error" id="track-error" data-error-for="track"></span>
                 </div>
 
-                <h3 class="form-section-title">Team lead <small>Primary contact</small></h3>
+                <h3 class="form-section-title">Team lead <small>Main contact</small></h3>
                 <div class="field">
                   <label for="leaderName">Full name <span>*</span></label>
                   <input id="leaderName" name="leaderName" type="text" required autocomplete="name" maxlength="120" placeholder="Team lead's name" aria-describedby="leaderName-error">
@@ -127,14 +127,14 @@
                 </div>
                 <div class="field">
                   <label for="members">Other team members <span data-members-required-mark hidden>*</span></label>
-                  <textarea id="members" name="members" rows="3" placeholder="One person per line: full name, email" aria-describedby="members-hint members-error"></textarea>
+                  <textarea id="members" name="members" rows="3" placeholder="One person per line: name, email" aria-describedby="members-hint members-error"></textarea>
                   <small class="field-hint" id="members-hint" data-members-hint>For teams of 2–4, list each member other than the team lead. Leave blank for a solo build.</small>
                   <span class="field-error" id="members-error" data-error-for="members"></span>
                 </div>
 
-                <h3 class="form-section-title">The project <small>Optional</small></h3>
+                <h3 class="form-section-title">Your project <small>Optional</small></h3>
                 <div class="field field-full">
-                  <label for="idea">What problem might you work on?</label>
+                  <label for="idea">What might you work on?</label>
                   <textarea id="idea" name="idea" rows="4" maxlength="1200" placeholder="A sentence or two is plenty."></textarea>
                   <span class="field-error" id="idea-error" data-error-for="idea"></span>
                 </div>
@@ -144,18 +144,18 @@
                   <span class="field-error" id="rules-error" data-error-for="rules"></span>
                 </div>
                 <div class="form-actions">
-                  <span class="form-action-note">Local check only / no data sent</span>
-                  <button class="button button-primary" type="submit">Show local confirmation <span aria-hidden="true">↗</span></button>
+                  <span class="form-action-note">Browser check only</span>
+                  <button class="button button-primary" type="submit">Show demo confirmation</button>
                 </div>
               </div>
             </form>
 
             <section class="form-success" data-form-success hidden tabindex="-1" role="status" aria-live="polite" aria-labelledby="success-title">
-              <p class="eyebrow">Local check / complete</p>
-              <h2 id="success-title">The form demo worked.</h2>
-              <p>Your entries passed this browser’s checks. They were not sent or saved, and you are not registered for the event. Contact the organisers for an official registration link.</p>
+              <p class="section-kicker">Demo complete</p>
+              <h2 id="success-title">Your entries passed the checks.</h2>
+              <p>They were not sent or saved. You are not registered for the event. Contact the organisers for an official registration link.</p>
               <a class="button button-outline" href="mailto:ieeefisat@fisat.ac.in">Email IEEE FISAT Student Branch</a>
-              <p class="success-back"><a href="./">Return to the event brief</a></p>
+              <p class="success-back"><a href="./">Return to the event details</a></p>
             </section>
           </div>
         </div>
@@ -163,13 +163,11 @@
     </main>
 
     <footer class="site-footer">
-      <div class="wrap">
-        <div class="footer-top">
-          <div><a class="brand footer-brand" href="./" aria-label="SyntaxHeist home"><span class="brand-mark" aria-hidden="true">SH<span>/27</span></span><span class="brand-text">SyntaxHeist<span>IEEE FISAT Student Branch</span></span></a><p class="footer-note">20–21 March 2027 / FISAT, Angamaly, Kerala</p></div>
-          <nav class="footer-links" aria-label="Contact and event links"><a href="mailto:ieeefisat@fisat.ac.in">Email the branch</a><a href="https://www.instagram.com/ieeefisat/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.linkedin.com/company/ieee-fisat-student-branch/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/IEEE-FISAT-Student-Branch" target="_blank" rel="noopener noreferrer">GitHub</a><a href="./">Home ↗</a></nav>
-        </div>
-        <div class="footer-bottom"><span>SyntaxHeist / SH-27</span><span>Site preview / no submission backend</span></div>
+      <div class="wrap footer-top">
+        <div><a class="brand footer-brand" href="./" aria-label="SyntaxHeist home"><span class="brand-mark" aria-hidden="true">SH</span><span class="brand-text">SyntaxHeist<span>IEEE FISAT Student Branch</span></span></a><p class="footer-note">20–21 March 2027 at FISAT, Angamaly</p></div>
+        <nav class="footer-links" aria-label="Contact and event links"><a href="mailto:ieeefisat@fisat.ac.in">Email the branch</a><a href="https://www.instagram.com/ieeefisat/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.linkedin.com/company/ieee-fisat-student-branch/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/IEEE-FISAT-Student-Branch" target="_blank" rel="noopener noreferrer">GitHub</a><a href="./">Home</a></nav>
       </div>
+      <div class="wrap footer-bottom"><p>A day and a night at FISAT</p><p>Browser-only demo; nothing is sent or saved.</p></div>
     </footer>
   </div>
 </body>
