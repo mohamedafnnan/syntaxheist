@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
+  actions: read
   contents: read
   pages: write
   id-token: write
@@ -31,6 +32,22 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: public
+      - name: Wait for Pages artifact registration
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          for attempt in $(seq 1 15); do
+            artifact_count="$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}/artifacts" --jq '[.artifacts[] | select(.name == "github-pages" and .expired == false)] | length' 2>/dev/null || echo 0)"
+            if [ "$artifact_count" = "1" ]; then
+              echo "GitHub Pages artifact is visible to the API."
+              exit 0
+            fi
+            echo "Waiting for one Pages artifact in the GitHub API ($attempt/15; found $artifact_count)."
+            sleep 2
+          done
+          echo "::error::Expected exactly one Pages artifact, but it did not become visible."
+          exit 1
       - name: Deploy to Pages
         id: deployment
         uses: actions/deploy-pages@v4
