@@ -21,6 +21,6 @@
 - [x] `public/manus-routes.json` lists exactly the two supported routes.
 - [x] Check `git diff --check`, script syntax, local HTTP routes, images and asset responses.
 - [x] Inspect desktop and mobile layouts for both pages at 320, 390, 768, 1024 and 1440 px; no horizontal overflow.
-- [ ] Commit and push the finished iteration to `main`.
-- [ ] Confirm the Pages workflow for that exact commit succeeds.
-- [ ] Verify the deployed HTML and assets under `/syntaxheist/` before reporting the live URL.
+- [x] Commit and push the finished iteration to `main`.
+- [x] Confirm the Pages workflow for that exact commit succeeds.
+- [x] Verify every deployed file byte-for-byte under `/syntaxheist/`; HTML local references stay project-relative.
