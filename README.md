@@ -1,6 +1,6 @@
 # SyntaxHeist
 
-A responsive two-page event website for **SyntaxHeist — 24-Hour Hackathon**, organized by IEEE FISAT Student Branch.
+A responsive, two-page site for **SyntaxHeist — 24-hour Hackathon**, organized by IEEE FISAT Student Branch. The event runs 20 March 2027, 10:00 AM to 21 March 2027, 10:00 AM at FISAT, Angamaly, Kerala.
 
 ## Stack
 
@@ -11,7 +11,7 @@ A responsive two-page event website for **SyntaxHeist — 24-Hour Hackathon**, o
 
 ## Notable features
 
-The site uses a distinctive “midnight terminal / editorial control room” identity: near-black surfaces, signal-lime actions, monospace metadata, bracketed corners, and a recurring 24-hour readout. The landing page covers the event brief, tracks, prizes, timeline, venue/directions, FAQs, and contact/social links. Registration lives on its own page with required fields, email/contact validation, rules confirmation, and an in-page success state.
+The site is a restrained field terminal: a near-black canvas, signal-lime status marks, hard rules, monospace event data, and an asymmetric editorial hierarchy. Official full-color IEEE and FISAT IEEE Student Branch marks sit together on a light plate; a real FISAT campus photograph appears only in the venue section. The landing page covers the brief, tracks, award categories, schedule, directions, FAQs, and contacts. Registration has its own practical form, field-level validation, and a clearly local confirmation state.
 
 ## Run locally
 
@@ -21,4 +21,4 @@ The site uses a distinctive “midnight terminal / editorial control room” ide
 
 Then open `http://localhost:3000`.
 
-This demo keeps submissions local to the browser; no registration data is sent to a backend.
+The form is a demonstration only. It checks entries in the browser and displays a confirmation, but sends or saves no registration data. It is not a production submission endpoint.

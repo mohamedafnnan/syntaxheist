@@ -1,26 +1,26 @@
 # SyntaxHeist delivery outcomes
 
-## 1. Responsive two-page event experience
+## Event pages and visual system
 
-- [x] The website contains at least two distinct pages: a home/landing page and a dedicated registration page.
-- [x] The layout works on mobile, tablet, and desktop without requiring login.
-- [x] Navigation, buttons, page links, and external links have real destinations or working interactions; no unfinished placeholder sections remain.
+- [x] `/` and `/register.html` form a complete, dependency-free public event site.
+- [x] Required facts, brief, tracks, award categories, schedule, venue/directions, FAQs, event logistics and organizer contacts are covered.
+- [x] The IEEE master brand and FISAT IEEE Student Branch marks stay full-color, uncropped and together on a contrasting plate.
+- [x] The real FISAT campus photograph appears as a framed venue image rather than repeated backdrop decoration.
+- [x] Semantic navigation, visible keyboard focus, reduced-motion handling, readable contrast and narrow-screen layouts are included.
 
-## 2. Landing page event story
+## Registration and interaction
 
-- [x] The landing page presents “SyntaxHeist – 24-Hour Hackathon,” a technology-focused tagline, IEEE FISAT Student Branch as organizer, and a prominent registration call to action.
-- [x] The page explains the open technology/innovation purpose, who can participate, the 24-hour format, and the event dates of 20 March 2027 10:00 AM to 21 March 2027 10:00 AM.
-- [x] The page presents tracks/themes, prizes, event highlights, a schedule/timeline, venue details, an external map/directions link, FAQs, contact information, and social links.
+- [x] The landing page countdown reports days/hours/minutes and transitions across before, during and after the event.
+- [x] `$ ./start_build --now` is keyboard operable and reveals the required exact response.
+- [x] The registration demo validates team/contact details, required agreement and member count, then confirms locally without sending or storing data.
+- [x] Verify menu, countdown, command reveal, form errors and confirmation in a browser.
 
-## 3. Registration workflow
+## Technical verification and release
 
-- [x] The registration form collects team name, team size, team leader name, email, contact number, college/institution, team member details, and preferred track/domain.
-- [x] The form includes a checkbox confirming event details and agreement to event rules.
-- [x] Required fields and email/contact values use basic client-side validation.
-- [x] A successful submission displays a clear confirmation message without navigating away, and an invalid submission keeps the user on the form with useful field feedback.
-
-## 4. Technical delivery and version control
-
-- [x] The implementation uses a basic dependency-free HTML/CSS/JavaScript stack and serves from a committed static output directory.
-- [x] `public/manus-routes.json` declares the complete page route set.
-- [x] The source is committed to the new private GitHub repository on `main`, and the managed project checkpoint is saved from that source.
+- [x] Plain HTML, CSS and JavaScript remain the only site dependencies; all project-site asset and navigation references are relative.
+- [x] `public/manus-routes.json` lists exactly the two supported routes.
+- [x] Check `git diff --check`, script syntax, local HTTP routes, images and asset responses.
+- [x] Inspect desktop and mobile layouts for both pages at 320, 390, 768, 1024 and 1440 px; no horizontal overflow.
+- [ ] Commit and push the finished iteration to `main`.
+- [ ] Confirm the Pages workflow for that exact commit succeeds.
+- [ ] Verify the deployed HTML and assets under `/syntaxheist/` before reporting the live URL.

@@ -1,6 +1,6 @@
 {
   "routes": [
-    { "path": "/", "title": "SyntaxHeist — 24-Hour Hackathon" },
-    { "path": "/register.html", "title": "Register — SyntaxHeist" }
+    { "path": "/", "title": "SyntaxHeist — 24-hour Hackathon at FISAT" },
+    { "path": "/register.html", "title": "Registration demo — SyntaxHeist" }
   ]
 }
