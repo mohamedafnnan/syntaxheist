@@ -315,37 +315,3 @@ html{scroll-behavior:smooth!important}
 @media(max-width:900px){.hero-copy{padding-left:0}.hero-visual{padding-top:8px}.guidelines-grid,.evaluation-grid{grid-template-columns:1fr;gap:34px}}
 @media(max-width:680px){.hero{padding-top:32px}.hero-details{margin-top:32px}.countdown b{font-size:clamp(2.3rem,11vw,3.4rem)}.section-pad{padding-block:48px}.manifesto{padding-block:54px}.guideline-list li{grid-template-columns:1fr;gap:6px}.footer-email{width:100%}.travel-access{padding:15px}.rubric>div{grid-template-columns:54px 1fr}}
 @media(max-width:430px){.hero{padding-top:34px}.hero-copy{padding-left:0}.hero-visual{padding-top:4px}.countdown b{font-size:2.35rem}.hero-card{margin-left:10px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}.has-scroll-reveal [data-reveal],.has-scroll-reveal [data-reveal].is-revealed{opacity:1;transform:none;transition:none}.site-header,.hero h1,.register-hero h1,.hero-lede,.register-lede,.hero-visual:before,.hero-card,.registration-ticket,.hero-stamp,.hero-details div,.section-index,.section-pad:before,.manifesto:after,.outcomes:after,.track-list li,.timeline li,.faq-list details,.outcome-notes div,.map-frame,.form,.form-success{animation:none}}
-@media(min-width:901px){.manifesto-grid>.section-index{transform:translate(-10px,18px)}.hero-copy{padding-left:clamp(22px,5vw,70px)}}
-@media(max-width:900px){.manifesto-grid>.section-index{transform:none}}
-/* Hero content is available immediately; scroll-reveal is reserved for below-the-fold groups. */
-.hero .reveal,.register-hero .reveal,.hero-card,.registration-ticket,.hero-stamp,.hero-details div{animation:none!important;opacity:1;transform:none}
-.register-hero{padding-block:clamp(34px,4.5vw,58px) 52px}
-.register-hero-grid{gap:45px}
-/* Shift the manifesto guide rail and its section marker left for a clearer offset. */
-@media(min-width:901px){
-  .manifesto:after,.outcomes:after,.section-pad:before{left:calc(50% - 614px)}
-  .manifesto-grid>.section-index{transform:translate(-28px,18px)}
-}
-/* Make the scroll reveal legible without becoming theatrical. */
-.has-scroll-reveal [data-reveal]{will-change:opacity,transform;transition-duration:.72s}
-.has-scroll-reveal [data-reveal].is-revealed{transition-delay:0s}
-/* Travel access cards make the three arrival options scannable at a glance. */
-.travel-access{padding:0;border:0;background:transparent}
-.travel-heading{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:14px;padding-bottom:12px;border-bottom:1px solid rgba(145,255,62,.38)}
-.travel-heading h3{margin:0;color:var(--yellow);font-size:1.15rem}
-.travel-heading p{margin:0;color:#a9c7a8;font-size:.8rem}
-.travel-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-.travel-grid article{display:flex;flex-direction:column;min-width:0;padding:15px;border:1px solid rgba(145,255,62,.28);background:rgba(3,6,4,.42)}
-.travel-grid article>span{color:var(--yellow);font-family:var(--display);font-size:.72rem;letter-spacing:.08em}
-.travel-grid h4{margin:12px 0 7px;color:var(--white);font-size:1rem;line-height:1.2}
-.travel-grid p{margin:0;color:#d8f0d5;font-size:.82rem;line-height:1.45}
-.travel-grid a{margin-top:auto;padding-top:12px;color:var(--yellow);font-size:.78rem;font-weight:700;line-height:1.35}
-.travel-access .travel-note{margin:12px 0 0;color:#a9c7a8;font-size:.78rem}
-@media(max-width:900px){.travel-grid{grid-template-columns:1fr 1fr}.travel-grid article:last-child{grid-column:1/-1}}
-@media(max-width:680px){.travel-heading{display:block}.travel-heading p{margin-top:4px}.travel-grid{grid-template-columns:1fr}.travel-grid article:last-child{grid-column:auto}.travel-grid article{min-height:0}}
-/* Keep the top organizer marks the same size as the approved footer marks. */
-.site-header .organizer-lockup img.student-branch-mark{width:158px;height:42px}
-.site-header .organizer-lockup img.fisat-mark{width:72px;height:56px}
-@media(max-width:680px){.site-header .organizer-lockup img.student-branch-mark{width:158px;height:42px}.site-header .organizer-lockup img.fisat-mark{width:72px;height:56px}}
-.organizer-link{display:block;line-height:0;text-decoration:none}
