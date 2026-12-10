@@ -1,46 +1,29 @@
-# SyntaxHeist implementation plan
+# SyntaxHeist redesign plan
 
 ## Product scope
+SyntaxHeist remains a dependency-free, two-page static event site for the IEEE FISAT Student Branch 24-hour hackathon: 20 March 2027, 10:00 AM to 21 March 2027, 10:00 AM at FISAT, Angamaly, Kerala. The landing page tells the event story; `register.html` is a browser-only registration preview with client-side validation and a local confirmation state.
 
-SyntaxHeist is a responsive, publicly accessible two-page event website for IEEE FISAT Student Branch's hypothetical 24-hour open-technology hackathon. The two routes are `/` for the event story and `/register.html` for a local registration demo. The site uses the supplied sample event details: 20 March 2027, 10:00 AM to 21 March 2027, 10:00 AM at Federal Institute of Science and Technology (FISAT), Angamaly, Kerala.
+## UI/UX audit and decisions
 
-The implementation stays plain HTML, CSS and JavaScript with no framework, runtime dependency, database, authentication or build step. The registration form validates in-browser and confirms locally; it sends and saves no participant data.
+The previous implementation had a clear semantic structure and good relative-path discipline, but its first screen behaved like a utility sheet: the raw dark terminal language, repeated bordered blocks, and “registration demo” CTA diluted event credibility. The campus image was treated as a small side note, the organizer lockup had limited compositional authority, and the page rhythm was too uniform. The mobile layout was functional but mostly a stack of desktop components.
 
-## Design direction: the FISAT overnight build sheet
+The redesign changes the experience rather than polishing the old direction. The hero now leads with one memorable value proposition, exact date/venue/mode metadata, a single primary CTA, and the campus image as an editorial field card. The organizer logos remain full-color, uncropped, undistorted and on a calm white plate. The content sequence is now identity → proposition → open brief → 24-hour arc → outcomes → venue → FAQs → conversion.
 
-Keep the brief's black-and-green technical edge, but ground it in the real event rather than generic terminal chrome. The landing page is composed like a concise working sheet for one Saturday-to-Sunday build: the campus photo, actual event window and draft timeline carry the identity. The command interaction stays as one deliberate terminal detail instead of making every label and section look like a console.
+## Design direction: editorial build brief
 
-### Visual system
+- **Brand essence:** curious, practical, confident, student-led.
+- **Brand voice:** direct, warm, selective; never overclaiming or pretending preview content is official.
+- **Palette:** warm paper `#f4f1e9` and soft paper `#eae6dc` for editorial calm; deep ink `#111b2b` for authority; IEEE-compatible blue `#1477a7` / `#075276` for action and navigation; signal yellow `#f3c84b` for moments of energy and orientation.
+- **Typography:** system sans for readable information and UI; Georgia serif italic for a restrained editorial voice on key words. No webfont dependency.
+- **Layout paradigm:** asymmetric editorial composition with numbered section markers, strong horizontal rules, a dark hero card, split information bands, and varied section rhythm rather than identical cards.
+- **Signature elements:** `SH` wordmark, yellow 24-hour stamp, “FIELD NOTE” hero card, numbered section indices, and the controlled terminal command kept only as a small footer easter egg.
+- **Motion philosophy:** short rise-in for first-screen content only, functional countdown, native details accordions, and focus/hover feedback. `prefers-reduced-motion` disables all animation and transforms.
 
-- Deep pine `#101811` is the page ground; raised panels use `#18241a` and `#223225`.
-- Soft leaf `#9fc878` and pale leaf `#c7e2a6` mark actions and active information, without turning every heading into neon.
-- Chalk `#f0f0e5` carries reading text; a muted near-white sheet is used once for factual event content.
-- Use a sans-serif system stack for display and body; reserve monospaced text for the literal command only.
-- Prefer plain sentence case and open layouts. Keep lines and boxes only when they clarify relationships or group information.
-- Show the real FISAT campus image once, at its actual 300×139 pixel size, beside the date and countdown. Keep official IEEE and FISAT IEEE Student Branch source marks full-color and uncropped on their contrasting plate.
+## Reference principles
+The g-IGNITE reference helped validate a few transferable patterns: establish date/venue/duration immediately, use a clear event arc, make the track/steps content scannable, keep the main CTA persistent in navigation, and use credibility through real organizer/venue context. SyntaxHeist does not reuse its layout, text, artwork, logos, or visual identity.
 
-### Content and hierarchy
+## Asset decisions
+Existing assets are sufficient. The full-color IEEE master brand and FISAT IEEE Student Branch mark are used together in a white lockup plate. The 300×139 FISAT campus photo is used once in the hero card, where it grounds the event in a real place. No new asset is required.
 
-- The first screen names the event, organizer, exact date and venue, describes who the event is for in direct language, and exposes the registration preview clearly.
-- A functional countdown shows days, hours and minutes. `$ ./start_build --now` stays keyboard operable and reveals exactly `OK // room unlocked. Bring the rough idea.`
-- Present track ideas as suggestions, not confirmed restrictions.
-- The supplied brief has no prize categories or amounts. Say those details are unconfirmed instead of inventing award labels or sums.
-- Mark the illustrative programme as a draft and identify event-day logistics that remain unknown.
-- Keep the separate form explicit that it is a local demonstration, not an official registration endpoint.
-
-The visual review used Anthropic's [official frontend-design skill](https://github.com/anthropics/skills/tree/main/skills/frontend-design) under Apache License 2.0. Its critique informed hierarchy, specific language and restraint; the original black/green brief and FISAT-specific content remain the design authority. The skill is not a runtime dependency.
-
-## Project structure
-
-- `public/index.html`: landing page with event context, suggested tracks, award-status note, draft timeline, venue/directions, FAQs and contact links.
-- `public/register.html`: dedicated team registration preview with accessible field-level validation and local confirmation.
-- `public/styles.css`: shared responsive design system and page layouts.
-- `public/assets/favicon.svg`: project-relative SyntaxHeist mark for the browser tab.
-- `public/script.js`: mobile navigation, countdown, terminal response and form behavior.
-- `public/manus-routes.json`: manifest for exactly the two public routes.
-- `serve.sh`: dependency-free local server.
-- `plan.md`, `TODO.md`: implementation rationale and acceptance outcomes.
-
-## Interaction and accessibility
-
-Use semantic navigation, headings, lists, form labels, error descriptions, visible focus and reduced-motion support. The mobile menu closes on Escape and after link selection. Form validation checks required details, email and phone formatting, team-member count and agreement; valid entries trigger a focused local confirmation only. No interaction implies data persistence or actual event registration.
+## Accessibility and implementation
+Semantic headings, labelled controls, keyboard focus, relative project paths, accessible menu state, form error announcements, native `<details>` FAQs, alt text, reduced motion, and mobile-first breakpoints are retained. No framework, package, database, authentication, analytics, or build tool is introduced.
