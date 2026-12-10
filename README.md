@@ -1,30 +1,46 @@
 # SyntaxHeist
 
-A responsive two-page site for **SyntaxHeist — 24-hour Hackathon**, organized by IEEE FISAT Student Branch. The event runs 20 March 2027, 10:00 AM to 21 March 2027, 10:00 AM at FISAT, Angamaly, Kerala.
+**A responsive event website for a 24-hour open-technology hackathon hosted by IEEE FISAT Student Branch.** Designed and built by [Mohamed Afnan](https://github.com/mohamedafnnan), the site brings event information and a registration-form demo together in one place.
 
-## Stack
+[Open the live site](https://mohamedafnnan.github.io/syntaxheist/) · [View the registration demo](https://mohamedafnnan.github.io/syntaxheist/register.html) · [Browse the source](https://github.com/mohamedafnnan/syntaxheist)
 
-- Plain HTML5 for semantic page structure
-- CSS3 for responsive layouts and the shared visual system
-- Vanilla JavaScript for navigation, countdown, terminal interaction and registration validation
-- Python's built-in `http.server` for dependency-free local serving
+## Event details
 
-## Design and features
+| Event | Details |
+| --- | --- |
+| **When** | 20 March 2027, 10:00 AM to 21 March 2027, 10:00 AM IST |
+| **Check-in** | From 9:15 AM on 20 March |
+| **Where** | FISAT, Angamaly, Kerala |
+| **Who can join** | Current college students; solo participants and teams of up to four |
+| **Format** | In-person, open-technology hackathon |
 
-The visual direction is a FISAT overnight build sheet: dark pine, restrained leaf green, clear event copy and one real campus photograph shown at its native size. Official full-color IEEE and FISAT IEEE Student Branch marks are kept together on a contrasting plate. The landing page covers the brief, suggested tracks, unconfirmed prize details, venue directions, practical FAQs and organizer contact links.
+The event page covers build tracks, the schedule, travel guidance, rules, judging criteria, prizes and recognition, and FAQs.
 
-The event runs from 10:00 AM on 20 March to 10:00 AM on 21 March 2027. Check-in begins at 9:15 AM. On mobile, the SyntaxHeist wordmark and menu stay sticky while the organizer marks scroll away in a separate strip. The countdown label is “Countdown,” and the timer uses Pixelify Sans. Both pages were checked at widths from 320 to 1280 pixels without horizontal overflow.
+**Registration note:** The form is a front-end demo. It validates entries in the browser but does not send or save them, so it does not register a team. For the official registration link, contact [IEEE FISAT Student Branch](mailto:fisatieeesb@gmail.com).
 
-The `$ ./start_build --now` interaction is functional. The registration page’s primary action reads “Confirm Registration.” Its form provides field-level client-side validation and a local demo confirmation.
+## Project highlights
 
-The visual refinement used Anthropic's [official frontend-design skill](https://github.com/anthropics/skills/tree/main/skills/frontend-design) (Apache License 2.0) as a critique of hierarchy, copy and generic template cues. The skill informed the design review only; it is not a site dependency or build step.
+The site uses semantic HTML, CSS, and vanilla JavaScript, with no front-end framework or build step.
+
+- **Two responsive pages:** An event landing page and a team registration demo adapt from narrow mobile screens to desktop.
+- **Mobile navigation:** At mobile widths, the SyntaxHeist wordmark and menu stay sticky while the organizer logos scroll away in a separate strip.
+- **Countdown and menu:** The countdown shows time until the event, time remaining during it, or that it has ended. Press Escape to close the menu.
+- **Team form validation:** Required team-member details adjust to the selected team size. Each additional member needs a name and email address.
+- **Accessible interaction details:** The pages include a skip-to-content link, semantic landmarks, labelled form fields, and inline validation messages.
+- **Deployment:** The static site is published with GitHub Pages.
+
+Have a question about the project or want to collaborate? [Reach me on GitHub](https://github.com/mohamedafnnan).
+
+## Responsive testing
+
+Both pages were checked in Chromium at 12 viewport widths. The range was 320 to 1280 pixels. Neither page had horizontal overflow. The mobile sticky header, logo strip, and menu were also checked while scrolling.
 
 ## Run locally
+
+The site files are in `public/`. Start the local server with:
 
 ```bash
 ./serve.sh
 ```
 
-Then open `http://localhost:3000`.
-
-The registration form is a demonstration only. “Confirm Registration” checks entries in the browser and displays a local confirmation, but sends or saves no registration data. It is not an official event registration endpoint.
+Then open <http://localhost:3000>.
