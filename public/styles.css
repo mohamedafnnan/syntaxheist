@@ -113,3 +113,72 @@ body{color:var(--white);background-color:var(--paper);background-image:linear-gr
 
 /* Full-width campus line art anchors both landing-page hero sections. */
 .hero,.register-hero{background-color:var(--paper);background-image:linear-gradient(180deg,rgba(6,10,7,.62),rgba(6,10,7,.83)),url("./assets/fisat-campus-line-architectural.webp");background-repeat:no-repeat;background-position:center,center;background-size:cover,cover}
+
+/* Four legible countdown units fit the card without the campus photo. */
+.countdown{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.countdown span{min-width:0;display:flex;flex-direction:column;align-items:center;gap:0}
+.countdown b{font-size:clamp(1.45rem,2.4vw,2rem);letter-spacing:-.04em}
+.countdown small{font-size:.78rem}
+
+/* Larger supporting copy and a clean sans-serif complement Pixelify Sans. */
+:root{--human:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--sans:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+body{font-family:var(--human)}
+h1,h2,h3,.wordmark,.section-index,.eyebrow,.topline,.hero-details span,.track-no,.timeline li div>span,.ticket-label,.form-kicker,.form-section-title,.hero-card-top,.countdown-block>p,.countdown b,.hero-stamp{font-family:var(--display)}
+.wordmark small,.site-nav a,.site-footer nav a,.button,.under-link,.hero-lede,.manifesto-main p,.section-head>p,.track-list p,.timeline li p,.outcome-notes p,.place-lede,.place address,.place-note,.faq-list details p,.registration-ticket p,.form-aside>p,.field label,.field-hint,.field-error,.check-field label{font-family:var(--human)}
+.topline{font-size:.78rem}
+.topline-inner{font-size:.78rem}
+.wordmark small{font-size:.76rem}
+.site-nav a,.site-footer nav a{font-size:.9rem}
+.button,.under-link{font-size:.96rem}
+.menu-toggle{font-size:.9rem}
+.hero-note{font-size:.92rem}
+.hero-card-top{font-size:.76rem}
+.countdown-block>p{font-size:.82rem}
+.hero-stamp small{font-size:.62rem}
+.hero-details span,.section-index{font-size:.8rem}
+.section-index span{font-size:.76rem}
+.hero-details strong{font-size:1rem}
+.pull-quote span,.track-no,.outcome-notes strong,.prize-strip strong{font-size:.84rem}
+.pull-quote a{font-size:.92rem}
+.track-list p,.timeline li p,.faq-list details p{font-size:1rem}
+.timeline li div>span,.timeline time small{font-size:.78rem}
+.outcome-notes p{font-size:1.05rem}
+.prize-strip span{font-size:1rem}
+.place address{font-size:1.08rem}
+.place-note{font-size:.92rem}
+.closing p:last-child{font-size:.92rem}
+.footer-bottom{font-size:.82rem}
+.terminal-command{font-size:.9rem}
+.ticket-label,.form-kicker{font-size:.82rem}
+.registration-ticket p{font-size:1rem}
+.registration-ticket span{font-size:.82rem}
+.form-aside>p{font-size:1rem}
+.form-aside>a,.success-back a{font-size:.94rem}
+.event-facts dt{font-size:.84rem}
+.event-facts dd{font-size:.92rem}
+.form-section-title small{font-size:.8rem}
+.field label{font-size:.92rem}
+.field-hint,.field-error{font-size:.86rem}
+.check-field label{font-size:.92rem}
+.form-action-note{font-size:.84rem}
+.site-footer nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:14px 25px}
+
+/* Keep the original-color official marks on contrasting surfaces. */
+.organizer-lockup{gap:10px;padding:0;border:0;background:transparent}
+.organizer-lockup img.student-branch-mark{width:170px;height:44px;padding:2px 4px;border:1px solid #d5d8d7;background:#fff;object-fit:contain}
+.organizer-lockup img.fisat-mark{width:108px;height:40px;padding:4px 6px;border:1px solid rgba(255,255,255,.36);background:#030604;object-fit:contain}
+.organizer-lockup i{height:29px;background:#42624f}
+
+/* Smooth in-page links clear the sticky header; honour reduced-motion settings. */
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+@media(max-width:680px){.organizer-lockup{gap:8px}.organizer-lockup img.student-branch-mark{width:138px;height:36px}.organizer-lockup img.fisat-mark{width:78px;height:29px;padding:3px 5px}.organizer-lockup i{height:22px}}
+@media(max-width:430px){
+  .countdown{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 6px}
+  .countdown b{font-size:1.55rem}
+  .countdown small{font-size:.78rem}
+  .organizer-lockup{gap:7px}
+  .organizer-lockup img.student-branch-mark{width:134px;height:35px}
+  .organizer-lockup img.fisat-mark{width:75px;height:28px}
+  html{scroll-padding-top:128px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
