@@ -400,7 +400,7 @@ html{scroll-behavior:smooth!important}
 
 /* Mobile navigation: recognizable hamburger control, black open panel, and clear open state. */
 @media(max-width:680px){
-  .site-header .menu-toggle{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-width:48px;min-height:42px;padding:9px 10px;background:transparent;color:var(--white);border:0}
+  .site-header .menu-toggle{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-width:48px;min-height:42px;padding:9px 10px;background:transparent;color:var(--white);border:0;transform:translateY(-4px)}
   .site-header .menu-toggle-label{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
   .site-header .menu-toggle-icon{display:inline-flex;flex-direction:column;justify-content:center;gap:4px;width:20px;height:20px}
   .site-header .menu-toggle-icon i{display:block;width:20px;height:2px;background:currentColor;transition:transform .2s ease,opacity .2s ease}
