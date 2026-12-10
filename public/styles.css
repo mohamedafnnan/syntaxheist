@@ -317,3 +317,5 @@ html{scroll-behavior:smooth!important}
 @media(max-width:430px){.hero{padding-top:34px}.hero-copy{padding-left:0}.hero-visual{padding-top:4px}.countdown b{font-size:2.35rem}.hero-card{margin-left:10px}}
 /* Use the supporting sans font for the informational topline. */
 .topline,.topline-inner,.topline span{font-family:var(--human)}
+/* Move the long section guide rail farther left, away from the content column. */
+@media(min-width:901px){.manifesto:after,.outcomes:after,.section-pad:before{left:calc(50% - 650px)}}
