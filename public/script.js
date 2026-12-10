@@ -74,7 +74,7 @@
       const now = Date.now();
       let remaining;
       if (now < start) {
-        countdown.state.textContent = 'Countdown to opening';
+        countdown.state.textContent = 'Countdown';
         remaining = start - now;
       } else if (now < end) {
         countdown.state.textContent = 'Event in progress / time remaining';
