@@ -341,3 +341,18 @@ html{scroll-behavior:smooth!important}
 @media(max-width:680px){.place-copy .map-frame{box-shadow:8px 8px 0 var(--blue-dark)}}
 /* Use a clean supporting sans for numeric markers across the event page. */
 .section-index>b,.track-no,.timeline time,.outcome-notes strong,.prize-strip strong,.rubric>div span,.countdown b,.hero-stamp{font-family:var(--human);font-weight:700;letter-spacing:.02em}
+/* Give the three outcomes a clear, intentional card rhythm. */
+@media(min-width:901px){
+  .outcomes-grid{grid-template-columns:1fr;gap:40px}
+  .outcomes h2{margin-top:0;max-width:680px}
+  .outcome-notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid #415265}
+  .outcome-notes div{grid-template-columns:1fr;gap:18px;min-height:150px;padding:24px 24px 22px;border-left:1px solid #415265}
+  .outcome-notes div:first-child{padding-left:0;border-left:0}
+  .outcome-notes div:last-child{padding-right:0}
+  .outcome-notes strong{font-size:.9rem}
+}
+@media(max-width:900px){
+  .outcomes-grid{grid-template-columns:1fr;gap:36px}
+  .outcome-notes{display:block}
+  .outcome-notes div{grid-template-columns:40px 1fr;min-height:0}
+}
