@@ -339,3 +339,5 @@ html{scroll-behavior:smooth!important}
 .place-copy .map-frame{aspect-ratio:1 / 1;min-height:0;height:auto;border-radius:18px;box-shadow:12px 12px 0 var(--blue-dark);overflow:hidden}
 .place-copy .map-frame iframe{height:100%}
 @media(max-width:680px){.place-copy .map-frame{box-shadow:8px 8px 0 var(--blue-dark)}}
+/* Use a clean supporting sans for numeric markers across the event page. */
+.section-index>b,.track-no,.timeline time,.outcome-notes strong,.prize-strip strong,.rubric>div span,.countdown b,.hero-stamp{font-family:var(--human);font-weight:700;letter-spacing:.02em}
