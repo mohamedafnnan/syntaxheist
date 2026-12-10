@@ -356,3 +356,19 @@ html{scroll-behavior:smooth!important}
   .outcome-notes{display:block}
   .outcome-notes div{grid-template-columns:40px 1fr;min-height:0}
 }
+/* Present the single prize pool as a focused podium panel. */
+.prize-track-grid{display:block}
+.prize-track{display:grid;grid-template-columns:minmax(180px,.72fr) minmax(0,1.28fr);gap:28px;align-items:center;padding:24px;border:1px solid rgba(243,200,75,.42);background:rgba(255,255,255,.035)}
+.prize-track h4{min-height:0;margin:0;color:var(--white);font-family:var(--display);font-size:clamp(1.35rem,2.1vw,2rem);font-weight:500;line-height:1.05}
+.prize-ranking{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:0}
+.prize-ranking li{display:flex;flex-direction:column;align-items:flex-start;gap:7px;padding:8px 18px;border-top:0;border-left:1px solid rgba(255,255,255,.16)}
+.prize-ranking li:first-child{padding-left:0;border-left:0}
+.prize-ranking span{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}
+.prize-ranking strong{font-size:1.75rem;line-height:1;color:var(--yellow)}
+.prize-ranking li:first-child strong{font-size:2.1rem}
+@media(max-width:680px){
+  .prize-track{grid-template-columns:1fr;gap:20px;padding:20px}
+  .prize-ranking li{padding-inline:12px}
+  .prize-ranking li:first-child{padding-left:0}
+  .prize-ranking strong,.prize-ranking li:first-child strong{font-size:1.45rem}
+}
