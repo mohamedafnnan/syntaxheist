@@ -200,13 +200,13 @@ html{scroll-behavior:smooth!important}
 @media(max-width:680px){.site-footer .footer-socials{justify-content:flex-start;gap:10px}}
 
 
-/* High-contrast monochrome organizer marks for the dark navigation rail. */
-.organizer-lockup{gap:9px;padding:5px 8px;border:1px solid rgba(255,255,255,.24);background:#030604}
+/* Organizer marks sit directly on the dark navigation rail without a frame. */
+.organizer-lockup{gap:9px;padding:0;border:0;background:transparent}
 .organizer-lockup img.student-branch-mark{width:134px;height:35px;padding:0;border:0;background:transparent;object-fit:contain}
-.organizer-lockup img.fisat-mark{width:36px;height:36px;padding:0;border:0;background:transparent;object-fit:contain}
+.organizer-lockup img.fisat-mark{width:50px;height:36px;padding:0;border:0;background:transparent;object-fit:contain}
 .organizer-lockup i{height:28px;background:#68756d}
-@media(max-width:680px){.organizer-lockup{gap:8px;padding:4px 7px}.organizer-lockup img.student-branch-mark{width:128px;height:33px}.organizer-lockup img.fisat-mark{width:34px;height:34px}}
-@media(max-width:430px){.organizer-lockup{gap:6px;padding:4px 6px}.organizer-lockup img.student-branch-mark{width:123px;height:32px}.organizer-lockup img.fisat-mark{width:32px;height:32px}}
+@media(max-width:680px){.organizer-lockup{gap:8px;padding:0}.organizer-lockup img.student-branch-mark{width:128px;height:33px}.organizer-lockup img.fisat-mark{width:46px;height:34px}}
+@media(max-width:430px){.organizer-lockup{gap:6px;padding:0}.organizer-lockup img.student-branch-mark{width:123px;height:32px}.organizer-lockup img.fisat-mark{width:44px;height:32px}}
 
 /* Per-track prize awards and recognition. */
 .prize-strip{display:block;grid-template-columns:none;gap:0;margin-top:65px;padding:24px 0;border-top:1px solid #415265;color:#c7d3dd}
