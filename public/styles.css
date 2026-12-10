@@ -397,3 +397,16 @@ html{scroll-behavior:smooth!important}
   .place-intro .travel-access{margin-top:28px;padding:18px 16px}
   .travel-grid article{padding:14px 0}
 }
+
+/* Mobile navigation: recognizable hamburger control, black open panel, and clear open state. */
+@media(max-width:680px){
+  .site-header .menu-toggle{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-width:48px;min-height:42px;padding:9px 10px;background:transparent;color:var(--white);border-color:var(--blue)}
+  .site-header .menu-toggle-label{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+  .site-header .menu-toggle-icon{display:inline-flex;flex-direction:column;justify-content:center;gap:4px;width:20px;height:20px}
+  .site-header .menu-toggle-icon i{display:block;width:20px;height:2px;background:currentColor;transition:transform .2s ease,opacity .2s ease}
+  .site-header .menu-toggle[aria-expanded="true"] .menu-toggle-icon i:nth-child(1){transform:translateY(6px) rotate(45deg)}
+  .site-header .menu-toggle[aria-expanded="true"] .menu-toggle-icon i:nth-child(2){opacity:0}
+  .site-header .menu-toggle[aria-expanded="true"] .menu-toggle-icon i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+  .site-header .site-nav.is-open{background:#000;border-color:#000}
+  .site-header .site-nav.is-open a{color:#fff}
+}

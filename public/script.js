@@ -15,6 +15,9 @@
       menuButton.setAttribute('aria-label', open ? 'Open navigation' : 'Close navigation');
     });
     navigation.querySelectorAll('a').forEach((link) => link.addEventListener('click', close));
+    window.addEventListener('scroll', () => {
+      if (menuButton.getAttribute('aria-expanded') === 'true') close();
+    }, { passive: true });
     document.addEventListener('keydown', (event) => {
       if (event.key === 'Escape' && menuButton.getAttribute('aria-expanded') === 'true') {
         close();
