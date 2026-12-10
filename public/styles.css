@@ -410,3 +410,6 @@ html{scroll-behavior:smooth!important}
   .site-header .site-nav.is-open{background:#000;border-color:#000}
   .site-header .site-nav.is-open a{color:#fff}
 }
+
+/* Match the Open Brief index to the informational event topline font. */
+#tracks .section-index,#tracks .section-index>b,#tracks .section-index span{font-family:var(--human)}
