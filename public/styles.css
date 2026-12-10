@@ -50,3 +50,21 @@ body{color:var(--ink);background-color:var(--paper)}
 .map-frame{animation:sh-rise .75s .25s cubic-bezier(.2,.75,.2,1) both}
 .form,.form-success{animation:sh-rise .75s .12s cubic-bezier(.2,.75,.2,1) both}
 @media(max-width:680px){.hero-card,.registration-ticket{animation-name:sh-card-drop}.section-pad:before,.manifesto:after,.outcomes:after{animation:none}}
+
+/* Inline SVG icon language */
+.svg-sprite{position:absolute;width:0;height:0;overflow:hidden}
+.icon{display:inline-block;width:1em;height:1em;vertical-align:-.16em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.button .icon,.under-link .icon{margin-left:.38em;transition:transform .28s cubic-bezier(.2,.8,.2,1)}
+.button:hover .icon{transform:translate(2px,-2px)}
+.under-link:hover .icon{transform:translateY(3px)}
+.hero-details span{display:flex;align-items:center;gap:6px}
+.hero-details span .icon{width:.95em;height:.95em;color:var(--blue)}
+.track-arrow{display:flex;align-items:center;justify-content:center}
+.track-arrow .icon{width:1.1em;height:1.1em;transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.track-list li:hover .track-arrow .icon{transform:translate(3px,-3px)}
+.address-line{display:inline-flex;align-items:flex-start;gap:8px}
+.address-line .icon{flex:0 0 auto;margin-top:.15em;color:var(--blue)}
+.event-facts dt{display:flex;align-items:center;gap:5px}
+.icon-arrow,.icon-down,.icon-left{overflow:visible}
+@keyframes sh-clock-tick{0%,100%{transform:rotate(0)}45%{transform:rotate(-7deg)}55%{transform:rotate(7deg)}}
+.countdown-block [data-countdown-state] .icon{animation:sh-clock-tick 2.8s ease-in-out infinite;transform-origin:50% 50%}
