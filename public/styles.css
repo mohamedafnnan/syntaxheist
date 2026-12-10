@@ -348,3 +348,4 @@ html{scroll-behavior:smooth!important}
 .site-header .organizer-lockup img.student-branch-mark{width:158px;height:42px}
 .site-header .organizer-lockup img.fisat-mark{width:72px;height:56px}
 @media(max-width:680px){.site-header .organizer-lockup img.student-branch-mark{width:158px;height:42px}.site-header .organizer-lockup img.fisat-mark{width:72px;height:56px}}
+.organizer-link{display:block;line-height:0;text-decoration:none}
