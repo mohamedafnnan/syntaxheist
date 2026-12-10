@@ -306,7 +306,7 @@ html{scroll-behavior:smooth!important}
 .rubric-note{margin:10px 0 0;color:var(--muted);font-size:.84rem;line-height:1.45}
 .footer-socials{align-items:center}
 .footer-email{color:var(--yellow)!important;font-size:.82rem!important;font-weight:700!important;white-space:nowrap}
-.footer-icon-text{font-family:var(--human);font-size:.72rem;font-weight:800;line-height:1}
+.footer-icon-text{display:block;font-family:Arial,Helvetica,sans-serif;font-size:1.2rem;font-weight:800;line-height:1;transform:translateY(-1px)}
 .has-scroll-reveal [data-reveal]{opacity:0;transform:translateY(18px);transition:opacity .55s ease,transform .55s cubic-bezier(.2,.7,.2,1)}
 .has-scroll-reveal [data-reveal].is-revealed{opacity:1;transform:none}
 .has-scroll-reveal [data-reveal]:nth-child(2){transition-delay:.06s}
