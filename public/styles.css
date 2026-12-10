@@ -327,3 +327,6 @@ html{scroll-behavior:smooth!important}
   .manifesto:after,.outcomes:after,.section-pad:before{left:calc(50% - 614px)}
   .manifesto-grid>.section-index{transform:translate(-28px,18px)}
 }
+/* Make the scroll reveal legible without becoming theatrical. */
+.has-scroll-reveal [data-reveal]{will-change:opacity,transform;transition-duration:.72s}
+.has-scroll-reveal [data-reveal].is-revealed{transition-delay:0s}
