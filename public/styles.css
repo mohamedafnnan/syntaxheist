@@ -181,7 +181,7 @@ html{scroll-behavior:smooth;scroll-padding-top:90px}
   .organizer-lockup img.fisat-mark{width:75px;height:28px}
   html{scroll-padding-top:128px}
 }
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
 /* Navigation scroll is intentionally smooth even when reduced motion is requested. */
 html{scroll-behavior:smooth!important}
 
@@ -198,3 +198,28 @@ html{scroll-behavior:smooth!important}
 .site-footer .footer-icon{display:block;width:20px;height:20px;fill:currentColor}
 .site-footer .footer-icon-mail{fill:none}
 @media(max-width:680px){.site-footer .footer-socials{justify-content:flex-start;gap:10px}}
+
+
+/* High-contrast monochrome organizer marks for the dark navigation rail. */
+.organizer-lockup{gap:9px;padding:5px 8px;border:1px solid rgba(255,255,255,.24);background:#030604}
+.organizer-lockup img.student-branch-mark{width:134px;height:35px;padding:0;border:0;background:transparent;object-fit:contain}
+.organizer-lockup img.fisat-mark{width:75px;height:28px;padding:0;border:0;background:transparent;object-fit:contain}
+.organizer-lockup i{height:24px;background:#68756d}
+@media(max-width:680px){.organizer-lockup{gap:8px;padding:4px 7px}.organizer-lockup img.student-branch-mark{width:128px;height:33px}.organizer-lockup img.fisat-mark{width:72px;height:27px}}
+@media(max-width:430px){.organizer-lockup{gap:6px;padding:4px 6px}.organizer-lockup img.student-branch-mark{width:123px;height:32px}.organizer-lockup img.fisat-mark{width:68px;height:25px}}
+
+/* Per-track prize awards and recognition. */
+.prize-strip{display:block;grid-template-columns:none;gap:0;margin-top:65px;padding:24px 0;border-top:1px solid #415265;color:#c7d3dd}
+.prize-intro{display:grid;grid-template-columns:230px minmax(0,1fr);gap:28px;align-items:baseline;margin-bottom:20px}
+.prize-intro h3{margin:0;color:var(--yellow);font-size:.78rem;font-weight:600;letter-spacing:.1em}
+.prize-intro p{margin:0;font-size:1rem;line-height:1.55}
+.prize-track-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.prize-track{min-width:0;padding:16px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.025)}
+.prize-track h4{min-height:2.5em;margin:0 0 12px;color:var(--white);font-family:var(--display);font-size:1.02rem;font-weight:500;line-height:1.25}
+.prize-ranking{display:grid;gap:0;margin:0;padding:0;list-style:none}
+.prize-ranking li{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid rgba(255,255,255,.12)}
+.prize-ranking span{color:#c7d3dd;font-size:.88rem}
+.prize-ranking strong{color:var(--yellow);font-family:var(--display);font-size:1.15rem;letter-spacing:0}
+.prize-recognition{margin:16px 0 0;color:#c7d3dd;font-size:.9rem;line-height:1.55}
+@media(max-width:900px){.prize-track-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.prize-strip{margin-top:48px}.prize-intro{grid-template-columns:1fr;gap:8px}.prize-track-grid{grid-template-columns:1fr;gap:10px}.prize-track h4{min-height:0;margin-bottom:10px}}

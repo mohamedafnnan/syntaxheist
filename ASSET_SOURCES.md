@@ -10,11 +10,13 @@ Venue copy was checked against the official FISAT Campus Life page. It identifie
 
 These files are kept locally in the repository instead of relying on hotlinked third-party images at runtime.
 
-The page keeps the IEEE master brand and FISAT Student Branch identifier as separate marks, retains their original blue colors, and places them on a light logo plate with a divider and breathing room rather than applying terminal blending or color filters.
+The header keeps the IEEE FISAT Student Branch and FISAT marks separate, in white against a black lockup with a divider. The original-color source files are retained; the white-on-transparent PNGs are monochrome pixel recolors of those supplied marks, not redrawn logos.
 
 ## Additional logo and footer icons
 
-- `public/assets/fisat-ieee-student-branch-full.png` — complete IEEE FISAT Student Branch lockup, including the emblem at left, sourced from the organization's public LinkedIn profile: https://www.linkedin.com/company/ieee-fisat-student-branch/. The site uses a crop to the logo's existing visible bounds only; the original colors and artwork are retained without filters or reconstruction.
+- `public/assets/fisat-ieee-student-branch-full.png` — complete IEEE FISAT Student Branch lockup, including the emblem at left, sourced from the organization's public LinkedIn profile: https://www.linkedin.com/company/ieee-fisat-student-branch/.
+- `public/assets/fisat-ieee-student-branch-mono.png` — white-on-transparent monochrome derivative of the complete student-branch mark, with transparent outer padding for the dark header.
+- `public/assets/fisat-logo-mono.png` — white-on-transparent monochrome derivative of the FISAT mark for the dark header; `public/assets/fisat-logo.png` remains the source asset.
 - The Instagram, LinkedIn and GitHub footer SVG paths are from Simple Icons (CC0 1.0): https://github.com/simple-icons/simple-icons/tree/develop/icons and https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md.
 - The email envelope path is from Lucide's `mail` icon: https://lucide.dev/icons/mail. Its ISC license and full required notice are reproduced below from https://lucide.dev/license.
 
