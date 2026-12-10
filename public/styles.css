@@ -330,3 +330,17 @@ html{scroll-behavior:smooth!important}
 /* Make the scroll reveal legible without becoming theatrical. */
 .has-scroll-reveal [data-reveal]{will-change:opacity,transform;transition-duration:.72s}
 .has-scroll-reveal [data-reveal].is-revealed{transition-delay:0s}
+/* Travel access cards make the three arrival options scannable at a glance. */
+.travel-access{padding:0;border:0;background:transparent}
+.travel-heading{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:14px;padding-bottom:12px;border-bottom:1px solid rgba(145,255,62,.38)}
+.travel-heading h3{margin:0;color:var(--yellow);font-size:1.15rem}
+.travel-heading p{margin:0;color:#a9c7a8;font-size:.8rem}
+.travel-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.travel-grid article{display:flex;flex-direction:column;min-width:0;padding:15px;border:1px solid rgba(145,255,62,.28);background:rgba(3,6,4,.42)}
+.travel-grid article>span{color:var(--yellow);font-family:var(--display);font-size:.72rem;letter-spacing:.08em}
+.travel-grid h4{margin:12px 0 7px;color:var(--white);font-size:1rem;line-height:1.2}
+.travel-grid p{margin:0;color:#d8f0d5;font-size:.82rem;line-height:1.45}
+.travel-grid a{margin-top:auto;padding-top:12px;color:var(--yellow);font-size:.78rem;font-weight:700;line-height:1.35}
+.travel-access .travel-note{margin:12px 0 0;color:#a9c7a8;font-size:.78rem}
+@media(max-width:900px){.travel-grid{grid-template-columns:1fr 1fr}.travel-grid article:last-child{grid-column:1/-1}}
+@media(max-width:680px){.travel-heading{display:block}.travel-heading p{margin-top:4px}.travel-grid{grid-template-columns:1fr}.travel-grid article:last-child{grid-column:auto}.travel-grid article{min-height:0}}
