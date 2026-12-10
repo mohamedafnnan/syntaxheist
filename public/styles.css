@@ -319,3 +319,9 @@ html{scroll-behavior:smooth!important}
 .topline,.topline-inner,.topline span{font-family:var(--human)}
 /* Move the long section guide rail farther left, away from the content column. */
 @media(min-width:901px){.manifesto:after,.outcomes:after,.section-pad:before{left:calc(50% - 650px)}}
+/* Keep arrival guidance beside the map on wide venue layouts. */
+.venue-access-layout{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);gap:18px;align-items:start}
+.venue-access-layout .travel-grid{grid-template-columns:1fr}
+.venue-access-layout .travel-grid article:last-child{grid-column:auto}
+.venue-access-layout .map-frame{margin:0;min-width:0}
+@media(max-width:900px){.venue-access-layout{grid-template-columns:1fr;gap:22px}}
