@@ -322,3 +322,8 @@ html{scroll-behavior:smooth!important}
 .hero .reveal,.register-hero .reveal,.hero-card,.registration-ticket,.hero-stamp,.hero-details div{animation:none!important;opacity:1;transform:none}
 .register-hero{padding-block:clamp(34px,4.5vw,58px) 52px}
 .register-hero-grid{gap:45px}
+/* Shift the manifesto guide rail and its section marker left for a clearer offset. */
+@media(min-width:901px){
+  .manifesto:after,.outcomes:after,.section-pad:before{left:calc(50% - 614px)}
+  .manifesto-grid>.section-index{transform:translate(-28px,18px)}
+}
