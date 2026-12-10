@@ -414,5 +414,5 @@ html{scroll-behavior:smooth!important}
 /* Match the Open Brief index to the informational event topline font. */
 #tracks .section-index,#tracks .section-index>b,#tracks .section-index span{font-family:var(--human)}
 /* Tighten the mobile header rhythm between the wordmark, menu, and organizer marks. */
-@media(max-width:680px){.site-header{min-height:122px}.site-header .organizer-lockup{top:64px}}
-@media(max-width:430px){.site-header{min-height:128px}.site-header .organizer-lockup{top:70px}}
+@media(max-width:680px){.site-header{min-height:110px}.site-header .organizer-lockup{top:52px}}
+@media(max-width:430px){.site-header{min-height:116px}.site-header .organizer-lockup{top:58px}}
