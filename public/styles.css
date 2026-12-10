@@ -329,3 +329,9 @@ html{scroll-behavior:smooth!important}
 .venue-access-layout .map-frame{aspect-ratio:1 / 1;min-height:0;height:auto;border-radius:18px;box-shadow:12px 12px 0 var(--blue-dark)}
 .venue-access-layout .map-frame iframe{height:100%}
 @media(max-width:680px){.venue-access-layout .map-frame{box-shadow:8px 8px 0 var(--blue-dark)}}
+/* Keep venue travel guidance in the page-left column beside the map. */
+.place-intro{min-width:0}
+.place-intro .travel-access{margin-top:34px}
+.place-copy{max-width:none}
+.place-copy .map-frame{margin-top:30px}
+@media(max-width:680px){.place-intro .travel-access{margin-top:28px}.place-copy .map-frame{margin-top:26px}}
