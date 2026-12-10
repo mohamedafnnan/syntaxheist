@@ -325,3 +325,7 @@ html{scroll-behavior:smooth!important}
 .venue-access-layout .travel-grid article:last-child{grid-column:auto}
 .venue-access-layout .map-frame{margin:0;min-width:0}
 @media(max-width:900px){.venue-access-layout{grid-template-columns:1fr;gap:22px}}
+/* Give the venue map a rounded, square card treatment. */
+.venue-access-layout .map-frame{aspect-ratio:1 / 1;min-height:0;height:auto;border-radius:18px;box-shadow:12px 12px 0 var(--blue-dark)}
+.venue-access-layout .map-frame iframe{height:100%}
+@media(max-width:680px){.venue-access-layout .map-frame{box-shadow:8px 8px 0 var(--blue-dark)}}
