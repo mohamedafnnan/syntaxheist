@@ -416,3 +416,5 @@ html{scroll-behavior:smooth!important}
 /* Tighten the mobile header rhythm between the wordmark, menu, and organizer marks. */
 @media(max-width:680px){.site-header{min-height:110px}.site-header .organizer-lockup{top:52px}}
 @media(max-width:430px){.site-header{min-height:116px}.site-header .organizer-lockup{top:58px}}
+/* Keep the countdown numerals and unit labels in Pixelify Sans. */
+.countdown b,.countdown small{font-family:var(--display)}
