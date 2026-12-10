@@ -418,3 +418,5 @@ html{scroll-behavior:smooth!important}
 @media(max-width:430px){.site-header{min-height:116px}.site-header .organizer-lockup{top:58px}}
 /* Keep the countdown numerals and unit labels in Pixelify Sans. */
 .countdown b,.countdown small{font-family:var(--display)}
+/* Let the complete mobile header, including organizer logos, scroll away. */
+@media(max-width:680px){.site-header{position:relative;top:auto}}
