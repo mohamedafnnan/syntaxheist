@@ -372,3 +372,27 @@ html{scroll-behavior:smooth!important}
   .prize-ranking li:first-child{padding-left:0}
   .prize-ranking strong,.prize-ranking li:first-child strong{font-size:1.45rem}
 }
+/* Accessibility and alignment pass: keep venue guidance readable and intentional. */
+.place-grid{align-items:start}
+.place-intro{display:flex;flex-direction:column;align-items:stretch}
+.place-intro .travel-access{width:100%;margin:34px 0 0;padding:22px 24px}
+.travel-heading{padding-bottom:14px;border-bottom:1px solid rgba(145,255,62,.28)}
+.travel-heading h3{margin:0 0 6px;font-size:1.3rem;font-weight:700;letter-spacing:.01em}
+.travel-heading p{margin:0;color:#c7e0c8;font-size:.88rem}
+.travel-grid{display:grid;grid-template-columns:1fr;gap:0}
+.travel-grid article{padding:16px 0;border-top:1px solid rgba(145,255,62,.2)}
+.travel-grid article:first-child{border-top:0}
+.travel-grid article>span{display:block;color:var(--yellow);font-family:var(--human);font-size:.76rem;font-weight:800;letter-spacing:.12em}
+.travel-grid h4{margin:5px 0 0;color:var(--white);font-size:1rem;font-weight:700;line-height:1.2}
+.travel-grid p{margin:7px 0 0}
+.travel-grid a{display:inline-block;margin-top:7px}
+.travel-access .travel-note{margin:0;padding-top:13px;border-top:1px solid rgba(145,255,62,.2)}
+.section-index{font-weight:700;letter-spacing:.08em}
+.section-index>b{font-size:1.05em;font-variant-numeric:tabular-nums;font-weight:800}
+.section-index span{font-family:var(--human);font-weight:700;letter-spacing:.1em}
+.track-no,.timeline time,.outcome-notes strong,.rubric>div span{font-variant-numeric:tabular-nums;font-weight:800}
+.place h2,.outcomes h2,.guidelines h2,.evaluation h2,.faq h2{font-weight:500}
+@media(max-width:680px){
+  .place-intro .travel-access{margin-top:28px;padding:18px 16px}
+  .travel-grid article{padding:14px 0}
+}
