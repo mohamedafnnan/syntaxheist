@@ -9,6 +9,35 @@ h1,h2{font-family:var(--display);font-weight:500;letter-spacing:-.045em!importan
 @media(max-width:900px){.register-hero-grid{grid-template-columns:1fr}}
 @media(max-width:680px){.hero{padding-top:55px}.hero h1,.register-hero h1{font-size:clamp(3.35rem,14vw,5.5rem)}.register-hero h1{width:100%}.hero-visual{padding:18px 8px 18px 0}.hero-card{margin-left:18px}.hero-details{margin-top:58px}.manifesto-grid{grid-template-columns:1fr}.pull-quote{margin-top:25px}.section-head{grid-template-columns:1fr;gap:18px}.section-head>p{padding-top:15px}.track-list{display:grid;grid-template-columns:1fr;gap:0}.track-list:before{display:none}.track-list li,.track-list li:nth-child(even),.track-list li:nth-child(3),.track-list li:nth-child(4){min-height:0;padding:20px 0;border-bottom:1px solid var(--line)}.timeline:before{left:91px}.timeline li{grid-template-columns:78px minmax(0,1fr);gap:28px}.timeline li:after{left:87px}.timeline time{font-size:1.35rem}.place-grid,.faq-grid{grid-template-columns:1fr;gap:36px}.register-hero-grid{gap:48px}.form-shell{gap:35px}}
 
+/* Dark navigation rail: official marks belong to the header, not a paper box */
+.site-header{border-bottom-color:var(--blue);background:rgba(16,23,18,.97);color:var(--white)}
+.site-header .wordmark{color:var(--white)}
+.site-header .wordmark small{color:#a8c1b4}
+.site-header .wordmark-symbol{border-color:var(--yellow);color:var(--yellow)}
+.site-header .wordmark-symbol span{color:var(--white)}
+.organizer-lockup{display:flex;align-items:center;gap:14px;margin-left:auto;padding:0;border:0;background:transparent}
+.organizer-lockup img{display:block;object-fit:contain;filter:brightness(0) saturate(100%) invert(87%) sepia(20%) saturate(740%) hue-rotate(38deg) brightness(101%) contrast(89%)}
+.organizer-lockup img.student-branch-mark{width:145px;height:36px}
+.organizer-lockup img.fisat-mark{width:104px;height:33px}
+.organizer-lockup i{width:1px;height:27px;background:#42624f}
+.site-header .site-nav a{color:#e7f0ea}
+.site-header .site-nav a:hover{color:var(--yellow)}
+.site-header .nav-cta{background:var(--blue);border-color:var(--blue);color:var(--white)}
+.site-header .nav-cta:hover{background:var(--yellow);border-color:var(--yellow);color:var(--ink)}
+.site-header .menu-toggle{border-color:#b6d0bf;background:transparent;color:var(--white)}
+.site-header .menu-toggle b{color:var(--yellow)}
+@media(max-width:900px){.site-header .site-nav{background:var(--ink-2);border-color:var(--blue)}.site-header .site-nav a{color:var(--white)}}
+@media(max-width:680px){.site-header{min-height:119px}.organizer-lockup{position:absolute;top:73px;left:50%;transform:translateX(-50%);z-index:1;gap:10px}.organizer-lockup img.student-branch-mark{width:124px;height:29px}.organizer-lockup img.fisat-mark{width:76px;height:27px}.organizer-lockup i{height:22px;background:#42624f}}
+@media(max-width:430px){.organizer-lockup{top:73px}.organizer-lockup img.student-branch-mark{width:116px}.organizer-lockup img.fisat-mark{width:71px}}
+
+/* Architectural venue drawing and editorial metadata marks */
+.meta-icon{display:inline-block;width:1.02em;height:1.02em;margin-right:.34em;vertical-align:-.16em;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+.hero-details span{display:flex;align-items:center;gap:2px}
+.place .section-index,.place .section-index span{color:#d7f0a0}
+.place .place-note{max-width:450px;color:#c7e0c8}
+
+/* Keep the venue drawing after the base venue color declaration. */
+
 
 /* Contrast and venue refinement */
 :root{--paper:#fbfaf5;--ink:#101712;--blue:#176247;--blue-dark:#0b382b;--yellow:#c9df58;--line:rgba(16,23,18,.24);--grid-line:rgba(16,23,18,.12)}
@@ -51,3 +80,7 @@ body{color:var(--ink);background-color:var(--paper)}
 .map-frame{animation:sh-rise .75s .25s cubic-bezier(.2,.75,.2,1) both}
 .form,.form-success{animation:sh-rise .75s .12s cubic-bezier(.2,.75,.2,1) both}
 @media(max-width:680px){.hero-card,.registration-ticket{animation-name:sh-card-drop}.section-pad:before,.manifesto:after,.outcomes:after{animation:none}}
+
+/* Final venue treatment: keep the architectural line drawing visible behind the venue copy. */
+.place{background-color:var(--ink);background-image:linear-gradient(90deg,rgba(11,56,43,.98) 0%,rgba(11,56,43,.82) 42%,rgba(11,56,43,.56) 100%),url('./assets/fisat-campus-line.png');background-repeat:no-repeat;background-position:center bottom;background-size:cover,100% auto}
+@media(max-width:680px){.place{background-size:cover,auto 52%;background-position:center,center bottom}}
