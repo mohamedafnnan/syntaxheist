@@ -1,6 +1,7 @@
 # SyntaxHeist
 
-**A responsive event website for a 24-hour open-technology hackathon hosted by IEEE FISAT Student Branch.** Designed and built by [Mohamed Afnan](https://github.com/mohamedafnnan), the site brings event information and a registration-form demo together in one place.
+**A responsive event website for a 24-hour open-technology hackathon hosted by IEEE FISAT Student Branch.**
+The site brings event information and a registration-form demo together in one place.
 
 [Open the live site](https://mohamedafnnan.github.io/syntaxheist/) · [View the registration demo](https://mohamedafnnan.github.io/syntaxheist/register.html) · [Browse the source](https://github.com/mohamedafnnan/syntaxheist)
 
