@@ -82,3 +82,33 @@ body{color:var(--ink);background-color:var(--paper)}
 /* Final venue treatment: keep the architectural line drawing visible behind the venue copy. */
 .place{background-color:var(--ink);background-image:linear-gradient(90deg,rgba(11,56,43,.98) 0%,rgba(11,56,43,.82) 42%,rgba(11,56,43,.56) 100%),url('./assets/fisat-campus-line.png');background-repeat:no-repeat;background-position:center bottom;background-size:cover,100% auto}
 @media(max-width:680px){.place{background-size:cover,auto 52%;background-position:center,center bottom}}
+
+/* Pixel-technology direction inspired by the supplied poster palette. */
+@font-face{font-family:"Pixelify Sans";font-style:normal;font-weight:400 700;font-display:swap;src:url("./assets/fonts/pixelify-sans-latin.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{color-scheme:dark;--paper:#060a07;--paper-2:#0c140e;--ink:#eaffea;--ink-2:#c8dfc8;--muted:#9ab29c;--line:rgba(127,255,78,.24);--blue:#8cff3e;--blue-dark:#1e6b32;--yellow:#91ff3e;--white:#efffed;--grid-line:rgba(140,255,62,.11);--sans:"Pixelify Sans",ui-monospace,monospace;--serif:"Pixelify Sans",ui-monospace,monospace;--display:"Pixelify Sans",ui-monospace,monospace;--human:"Pixelify Sans",ui-monospace,monospace}
+body{color:var(--white);background-color:var(--paper);background-image:linear-gradient(rgba(104,255,70,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(104,255,70,.055) 1px,transparent 1px);background-size:44px 44px;background-attachment:fixed}
+.topline,.site-footer,.outcomes{background:#030604;color:var(--white)}
+.site-header{background:rgba(4,9,5,.96);border-bottom-color:rgba(140,255,62,.32)}
+.site-header .wordmark,.site-header .site-nav a{color:var(--white)}
+.site-header .wordmark small{color:#add0a7}
+.site-header .menu-toggle{color:var(--white);border-color:var(--blue)}
+.site-header .nav-cta,.nav-cta,.button-primary{background:var(--yellow);border-color:var(--yellow);color:#071008}
+.site-header .nav-cta:hover,.nav-cta:hover,.button-primary:hover{background:#c0ff72;border-color:#c0ff72;color:#071008}
+.hero h1,.register-hero h1{color:var(--white)}
+.hero h1 em,.register-hero h1 em,h2 em{color:var(--yellow)}
+.hero-lede,.section-head>p,.manifesto-main p,.outcome-notes p{color:var(--ink-2)}
+.manifesto{background:#123c1e;color:var(--white)}
+.tracks,.faq{background:var(--paper)}
+.schedule{background:var(--paper-2);color:var(--white)}
+.hero-card,.registration-ticket{background:#0b130c;color:var(--white);border:1px solid rgba(140,255,62,.55)}
+.form,.form-success{background:#0b130c;color:var(--white)}
+.form input,.form select,.form textarea{background:#060a07;color:var(--white);border-color:rgba(140,255,62,.38)}
+.closing{background:var(--yellow);color:#071008}
+.button-light{background:var(--yellow);border-color:var(--yellow);color:#071008}
+.button-light:hover{background:#c0ff72;border-color:#c0ff72;color:#071008}
+.map-frame{border-color:var(--yellow);background:#0a120c;box-shadow:14px 14px 0 #174d24}
+.hero-details strong,.timeline time,.form-section-title,.faq-list summary{color:var(--white)}
+.section-index,.section-index span,.eyebrow,.ticket-label,.countdown-block>p{color:var(--yellow)}
+::selection{background:var(--yellow);color:#071008}
+@media(max-width:680px){.map-frame{box-shadow:8px 8px 0 #174d24}}
+@media(max-width:680px){.form-shell{grid-template-columns:minmax(0,1fr);gap:35px}}
