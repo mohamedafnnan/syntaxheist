@@ -363,14 +363,15 @@ html{scroll-behavior:smooth!important}
 .prize-ranking{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:0}
 .prize-ranking li{display:flex;flex-direction:column;align-items:flex-start;gap:7px;padding:8px 18px;border-top:0;border-left:1px solid rgba(255,255,255,.16)}
 .prize-ranking li:first-child{padding-left:0;border-left:0}
-.prize-ranking span{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}
-.prize-ranking strong{font-size:1.75rem;line-height:1;color:var(--yellow)}
-.prize-ranking li:first-child strong{font-size:2.1rem}
+.prize-ranking span{font-size:.92rem;letter-spacing:.08em;text-transform:uppercase}
+.prize-ranking strong{font-size:2rem;line-height:1;color:var(--yellow)}
+.prize-ranking li:first-child strong{font-size:2.3rem}
 @media(max-width:680px){
   .prize-track{grid-template-columns:1fr;gap:20px;padding:20px}
   .prize-ranking li{padding-inline:12px}
   .prize-ranking li:first-child{padding-left:0}
-  .prize-ranking strong,.prize-ranking li:first-child strong{font-size:1.45rem}
+  .prize-ranking strong{font-size:1.6rem}
+  .prize-ranking li:first-child strong{font-size:1.75rem}
 }
 /* Accessibility and alignment pass: keep venue guidance readable and intentional. */
 .place-grid{align-items:start}
