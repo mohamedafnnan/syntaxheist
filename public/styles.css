@@ -184,3 +184,17 @@ html{scroll-behavior:smooth;scroll-padding-top:90px}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 /* Navigation scroll is intentionally smooth even when reduced motion is requested. */
 html{scroll-behavior:smooth!important}
+
+
+/* Make the navigation wordmark the primary brand signal. */
+.site-header .wordmark{font-size:1.3rem;letter-spacing:-.035em}
+.site-header .wordmark small{display:none}
+@media(max-width:680px){.site-header .wordmark{font-size:1.14rem}}
+
+/* Compact, recognizable footer marks with accessible names on their links. */
+.site-footer .footer-socials{display:flex;align-items:center;gap:12px}
+.site-footer .footer-socials .footer-icon-link{display:inline-grid;place-items:center;width:42px;height:42px;border:1px solid rgba(145,255,62,.42);color:var(--yellow);text-decoration:none;transition:transform .18s ease,color .18s ease,background-color .18s ease,border-color .18s ease}
+.site-footer .footer-socials .footer-icon-link:hover{transform:translateY(-2px);border-color:var(--yellow);background:var(--yellow);color:#071008}
+.site-footer .footer-icon{display:block;width:20px;height:20px;fill:currentColor}
+.site-footer .footer-icon-mail{fill:none}
+@media(max-width:680px){.site-footer .footer-socials{justify-content:flex-start;gap:10px}}
