@@ -45,3 +45,9 @@ The site files are in `public/`. Start the local server with:
 ```
 
 Then open <http://localhost:3000>.
+
+## Usage & customization
+
+- Edit event copy, schedule, FAQs, and styles inside `public/` (`index.html`, `register.html`, and linked CSS/JS assets).
+- Pushing changes to the default branch updates the published GitHub Pages site automatically.
+
